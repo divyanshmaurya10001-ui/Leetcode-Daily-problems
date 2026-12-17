@@ -1,6 +1,6 @@
 class Solution {
 public:
-    // Tumhara code (bas naam badal diya hai)
+   
     int atMost(vector<int>& nums, int k) {
         if(k<0)return 0;
         int n= nums.size();
@@ -18,7 +18,6 @@ public:
         return count;
     }
 
-    // Sirf yeh 3 lines add karni hain
     int numSubarraysWithSum(vector<int>& nums, int k) {
         return atMost(nums, k) - atMost(nums, k - 1);
     }
