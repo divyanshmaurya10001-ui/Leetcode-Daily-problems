@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0930-binary-subarrays-with-sum](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0930-binary-subarrays-with-sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1004-max-consecutive-ones-iii) |
+| [1248-count-number-of-nice-subarrays](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1248-count-number-of-nice-subarrays) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0771-jewels-and-stones) |
 | [0904-fruit-into-baskets](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0930-binary-subarrays-with-sum) |
+| [1248-count-number-of-nice-subarrays](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1796-second-largest-digit-in-a-string](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1796-second-largest-digit-in-a-string) |
 ## Matrix
@@ -76,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0172-factorial-trailing-zeroes](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0172-factorial-trailing-zeroes) |
 | [0412-fizz-buzz](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0509-fibonacci-number) |
+| [1248-count-number-of-nice-subarrays](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1248-count-number-of-nice-subarrays) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1903-largest-odd-number-in-string](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1903-largest-odd-number-in-string) |
@@ -190,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0560-subarray-sum-equals-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1004-max-consecutive-ones-iii) |
+| [1248-count-number-of-nice-subarrays](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1480-running-sum-of-1d-array](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1480-running-sum-of-1d-array) |
 ## Sliding Window
@@ -201,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0930-binary-subarrays-with-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1004-max-consecutive-ones-iii) |
+| [1248-count-number-of-nice-subarrays](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Counting
