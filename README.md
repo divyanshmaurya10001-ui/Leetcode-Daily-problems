@@ -326,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0232-implement-queue-using-stacks) |
+| [0707-design-linked-list](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0707-design-linked-list) |
 ## Queue
 |  |
 | ------- |
@@ -345,4 +346,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0572-subtree-of-another-tree](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0572-subtree-of-another-tree) |
+## Linked List
+|  |
+| ------- |
+| [0707-design-linked-list](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0707-design-linked-list) |
 <!---LeetCode Topics End-->
