@@ -349,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0237-delete-node-in-a-linked-list) |
 | [0707-design-linked-list](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0707-design-linked-list) |
 <!---LeetCode Topics End-->
