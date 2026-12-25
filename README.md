@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0042-trapping-rain-water) |
+| [0061-rotate-list](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0061-rotate-list) |
 | [0125-valid-palindrome](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0125-valid-palindrome) |
 | [0287-find-the-duplicate-number](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0344-reverse-string) |
@@ -352,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0024-swap-nodes-in-pairs) |
+| [0061-rotate-list](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0061-rotate-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0203-remove-linked-list-elements](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0203-remove-linked-list-elements) |
 | [0237-delete-node-in-a-linked-list](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0237-delete-node-in-a-linked-list) |
