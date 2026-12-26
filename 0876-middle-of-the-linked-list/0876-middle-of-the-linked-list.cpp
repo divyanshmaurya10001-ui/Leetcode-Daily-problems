@@ -16,7 +16,8 @@ public:
 
         while(fast!=NULL && fast->next!=NULL){
              slow= slow->next;
-            fast= fast->next->next;
+            fast= fast->next->next;//agar fastr ka next NULL ho gaya toh next ka next toh obviously hi NULL hoga toh compiler error de dega
+            
           
         }
         return slow;
