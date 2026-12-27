@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0070-climbing-stairs) |
 | [0172-factorial-trailing-zeroes](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0172-factorial-trailing-zeroes) |
+| [0319-bulb-switcher](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0509-fibonacci-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1248-count-number-of-nice-subarrays) |
@@ -377,4 +378,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0237-delete-node-in-a-linked-list](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0237-delete-node-in-a-linked-list) |
 | [0707-design-linked-list](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0876-middle-of-the-linked-list) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
