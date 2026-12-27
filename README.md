@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1539-kth-missing-positive-number](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1539-kth-missing-positive-number) |
 | [1672-richest-customer-wealth](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1672-richest-customer-wealth) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/2016-maximum-difference-between-increasing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1248-count-number-of-nice-subarrays) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1796-second-largest-digit-in-a-string](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1796-second-largest-digit-in-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/3842-toggle-light-bulbs) |
 ## Matrix
 |  |
 | ------- |
@@ -132,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0414-third-maximum-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0977-squares-of-a-sorted-array) |
+| [3842-toggle-light-bulbs](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/3842-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
@@ -237,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0412-fizz-buzz) |
+| [3842-toggle-light-bulbs](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
