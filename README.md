@@ -388,4 +388,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0319-bulb-switcher) |
+## Database
+|  |
+| ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1757-recyclable-and-low-fat-products) |
 <!---LeetCode Topics End-->
