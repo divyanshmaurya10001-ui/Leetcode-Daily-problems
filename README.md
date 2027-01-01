@@ -98,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0240-search-a-2d-matrix-ii) |
+| [0278-first-bad-version](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0349-intersection-of-two-arrays) |
 | [1004-max-consecutive-ones-iii](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1004-max-consecutive-ones-iii) |
@@ -395,4 +396,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0595-big-countries](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0595-big-countries) |
 | [1148-article-views-i](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1148-article-views-i) |
 | [1757-recyclable-and-low-fat-products](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/1757-recyclable-and-low-fat-products) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/divyanshmaurya10001-ui/Leetcode-Daily-problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
